@@ -34,6 +34,12 @@ We also introduce **Virtual4DSG**, a benchmark with paired global and temporal r
 
 ---
 
+## Demo
+
+https://github.com/user-attachments/assets/68e43e7c-a865-4a46-a64c-f77491a68669
+
+---
+
 ## News
 
 - **[2026/12]** Virtual4DSG dataset released on [Hugging Face](https://huggingface.co/datasets/jaewonbae/Virtual4DSG).
