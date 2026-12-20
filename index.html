@@ -63,7 +63,7 @@
 
 <section class="section pt-0 teaser">
   <div class="container is-max-desktop">
-    <img src="./static/images/teaser.png" alt="In4Graph teaser">
+    <img src="./static/images/teaser.svg" alt="In4Graph teaser">
     <h2 class="subtitle has-text-centered">
       <b>In4Graph</b> updates a persistent <b>global scene graph</b> while predicting frame-wise
       <b>temporal human-object relations</b> from streaming 3D observations.
@@ -83,7 +83,7 @@
 <section class="section method">
   <div class="container is-max-desktop">
     <h2 class="title is-3 has-text-centered">Method</h2>
-    <img src="./static/images/method.png" alt="In4Graph framework" class="method-media">
+    <img src="./static/images/method.svg" alt="In4Graph framework" class="method-media">
     <div class="content has-text-justified mt-4">
       <p>We introduce In4Graph, in which a global and a temporal branch predict the two kinds of edges in separate predicate spaces while sharing object identities. An object memory keeps previously observed objects and their estimated positions, giving both branches context about objects that are out of view or occluded. The temporal branch reasons causally over the human actor and its nearby objects to recognize interactions as they occur, while the global branch averages each relation&rsquo;s evidence over frames and resets it when either object moves, so that stale relations are not retained. The branches exchange information in both directions: global scene context informs interaction recognition, and temporally refined object features update global node representations.</p>
     </div>
