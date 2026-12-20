@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>In4Graph: Incremental Global-Temporal 4D Scene Graph Generation for Dynamic Human Environments</title>
+  <meta name="description" content="In4Graph (AAAI 2027): incremental global-temporal 4D scene graph generation for dynamic human environments, and the Virtual4DSG benchmark.">
+  <meta property="og:title" content="In4Graph (AAAI 2027)">
+  <meta property="og:description" content="Incremental Global-Temporal 4D Scene Graph Generation for Dynamic Human Environments">
+  <meta property="og:image" content="https://autocompsyslab.github.io/In4Graph/static/images/teaser.png">
+  <meta property="og:url" content="https://autocompsyslab.github.io/In4Graph/">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <style>
+    body { font-family: 'Noto Sans', sans-serif; }
+    .publication-title { font-weight: 700; line-height: 1.3; }
+    .publication-authors { font-size: 1.15rem; }
+    .publication-authors a { color: #3273dc; }
+    .publication-venue { font-size: 1.2rem; font-weight: 600; margin-top: .6rem; }
+    .publication-links { margin-top: 1.2rem; }
+    .publication-links .button { margin: .25rem; }
+    .teaser img, .method-media, .demo video { width: 100%; border-radius: 6px; }
+    .teaser .subtitle { margin-top: 1rem; font-size: 1.1rem; line-height: 1.6; }
+    .section.band { background: #f7f7f9; }
+    .content.abstract p { text-align: justify; line-height: 1.7; }
+    pre.bibtex { position: relative; background: #f5f5f5; border-radius: 6px; padding: 1.2rem; font-size: .85rem; white-space: pre; overflow-x: auto; }
+    .copy-btn { position: absolute; top: .6rem; right: .6rem; }
+    footer.footer { padding: 2rem 1.5rem; background: #fff; font-size: .9rem; color: #777; }
+  </style>
+</head>
+<body>
+
+<section class="hero">
+  <div class="hero-body">
+    <div class="container is-max-desktop has-text-centered">
+      <h1 class="title is-2 publication-title">In4Graph: Incremental Global-Temporal 4D Scene Graph Generation for Dynamic Human Environments</h1>
+      <div class="publication-authors">
+        <a href="https://jaewonbae.github.io/">Jaewon Bae</a>,
+        <a href="https://uehwan.github.io/people/Ue-Hwan-Kim/">Ue-Hwan Kim</a>*
+      </div>
+      <div class="publication-authors">Gwangju Institute of Science and Technology (GIST)</div>
+      <div class="is-size-6 has-text-grey">*Corresponding author</div>
+      <div class="publication-venue">AAAI 2027</div>
+      <div class="publication-links">
+        <a href="https://arxiv.org/abs/2612.04994" class="button is-rounded is-dark">
+          <span class="icon"><i class="ai ai-arxiv"></i></span><span>arXiv</span>
+        </a>
+        <a href="https://github.com/AutoCompSysLab/In4Graph" class="button is-rounded is-dark">
+          <span class="icon"><i class="fab fa-github"></i></span><span>Code</span>
+        </a>
+        <a href="https://huggingface.co/datasets/jaewonbae/Virtual4DSG" class="button is-rounded is-dark">
+          <span class="icon"><i class="fas fa-database"></i></span><span>Dataset</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section pt-0 teaser">
+  <div class="container is-max-desktop">
+    <img src="./static/images/teaser.png" alt="In4Graph teaser">
+    <h2 class="subtitle has-text-centered">
+      <b>In4Graph</b> updates a persistent <b>global scene graph</b> while predicting frame-wise
+      <b>temporal human-object relations</b> from streaming 3D observations.
+    </h2>
+  </div>
+</section>
+
+<section class="section band">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered">Abstract</h2>
+    <div class="content abstract">
+      <p>Scene graphs provide embodied agents with a structured representation for maintaining knowledge of their surroundings. In dynamic human environments, this requires both a persistent estimate of the current scene state and recognition of human-object interactions as they occur. Existing 3D scene graph methods typically emphasize persistent scene structure, while many 4D approaches focus on time-varying interactions; jointly modeling both remains underexplored. We formulate incremental global-temporal 4D scene graph generation, in which a system updates a persistent global scene graph while predicting frame-wise temporal human-object relations from streaming 3D observations. We introduce In4Graph, a dual-branch framework that models global and temporal relations in separate predicate spaces and exchanges information bidirectionally between the branches. Persistent scene context supports temporal reasoning, and temporally refined object features update global node representations. We also introduce Virtual4DSG, a benchmark with 3D observations, persistent object identities, human motion, and paired global and temporal relation annotations. On Virtual4DSG, In4Graph achieves global scan-level R@1000 of 92.3% and temporal scan-level R@3 of 61.2%, exceeding the strongest adapted baseline in the main comparison by 5.6 and 50.3 points, respectively. It also achieves the highest temporal recall at every level of target occlusion and higher global recall than both 3D baselines at intermediate scene states. Ablations show that the full In4Graph model achieves higher global and temporal recall than variants with a shared encoder or one-way exchange.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section method">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered">Method</h2>
+    <img src="./static/images/method.png" alt="In4Graph framework" class="method-media">
+    <div class="content has-text-justified mt-4">
+      <p>We introduce In4Graph, in which a global and a temporal branch predict the two kinds of edges in separate predicate spaces while sharing object identities. An object memory keeps previously observed objects and their estimated positions, giving both branches context about objects that are out of view or occluded. The temporal branch reasons causally over the human actor and its nearby objects to recognize interactions as they occur, while the global branch averages each relation&rsquo;s evidence over frames and resets it when either object moves, so that stale relations are not retained. The branches exchange information in both directions: global scene context informs interaction recognition, and temporally refined object features update global node representations.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section band demo">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered">Demo</h2>
+    <video autoplay muted loop playsinline controls preload="metadata" poster="./static/images/demo_poster.jpg">
+      <source src="./static/videos/demo.mp4" type="video/mp4">
+    </video>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3">BibTeX</h2>
+<pre class="bibtex"><button class="button is-small is-rounded copy-btn" onclick="copyBibtex(this)">Copy</button><code id="bibtex">@misc{bae2026in4graph,
+  title         = {{In4Graph}: Incremental Global-Temporal {4D} Scene Graph Generation for Dynamic Human Environments},
+  author        = {Bae, Jaewon and Kim, Ue-Hwan},
+  year          = {2026},
+  eprint        = {2612.04994},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2612.04994},
+  note          = {Accepted to AAAI 2027}
+}</code></pre>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container has-text-centered">
+    Page layout inspired by <a href="https://github.com/nerfies/nerfies.github.io">Nerfies</a>.
+  </div>
+</footer>
+
+<script>
+  function copyBibtex(btn) {
+    navigator.clipboard.writeText(document.getElementById('bibtex').innerText).then(function () {
+      btn.innerText = 'Copied!';
+      setTimeout(function () { btn.innerText = 'Copy'; }, 1500);
+    });
+  }
+</script>
+</body>
+</html>
