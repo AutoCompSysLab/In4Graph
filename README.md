@@ -4,28 +4,29 @@
 
 ### AAAI 2027
 
-**[Jaewon Bae](https://jaewonbae.github.io/), [Ue-Hwan Kim](https://uehwan.github.io/people/Ue-Hwan-Kim/)\***  
-Gwangju Institute of Science and Technology (GIST)
+**[Jaewon Bae](https://jaewonbae.github.io/)<sup>1</sup>, [Ue-Hwan Kim](https://uehwan.github.io/people/Ue-Hwan-Kim/)<sup>1,&dagger;</sup>**  
+<sup>1</sup>Gwangju Institute of Science and Technology (GIST)  
+<sup>&dagger;</sup>Corresponding author
 
 </div>
 
 <div align="center">
 <img src="https://img.shields.io/badge/AAAI-2027-4b44ce">
+<a href="https://autocompsyslab.github.io/In4Graph/">
+<img src="https://img.shields.io/badge/Project-Page-2ea44f">
+</a>
 <a href="https://arxiv.org/abs/2612.04994">
 <img src="https://img.shields.io/badge/arXiv-PDF-b31b1b">
 </a>
 <a href="https://huggingface.co/datasets/jaewonbae/Virtual4DSG">
 <img src="https://img.shields.io/badge/Dataset-Hugging%20Face-FFD21E">
 </a>
-<a href="LICENSE">
-<img src="https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-929292">
-</a>
 
 </div>
 
 ---
 <p align="center">
-  <img src="image/teaser.png" width="90%">
+  <img src="image/teaser.svg" width="90%">
 </p>
 
 **In4Graph** is a dual-branch framework for **incremental global-temporal 4D scene graph generation**: from streaming 3D observations, it updates a persistent **global scene graph** while predicting frame-wise **temporal human-object relations**.
